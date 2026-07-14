@@ -11,7 +11,6 @@ you might want to build:
 
 * [Android](android_build_instructions.md) (Build on Linux)
 * [Android Cast](android_cast_build_instructions.md) (Build on Linux)
-* [Chrome OS](chromeos_build_instructions.md) (Build on Linux)
 * [Fuchsia](fuchsia/build_instructions.md)
 * [iOS](ios/build_instructions.md) (Build on Mac)
 * [Linux](linux/build_instructions.md)
