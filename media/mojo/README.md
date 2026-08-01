@@ -381,12 +381,8 @@ in the browser process. They must defend against compromised media components.
       `RenderFrameHostImpl`/`MediaInterfaceProxy`  in the browser process
       directly.
 
-#### ChromeCast
 
-* `MediaService` in the Browser process (registered in
-  `CastContentBrowserClient` with `CastMojoMediaClient`)
-* `MojoRenderer` + `CastRenderer`
-* `MojoCdm` + `CastCdm`
+
 
 #### Desktop (ChromeOS/Linux/Mac/Windows)
 
